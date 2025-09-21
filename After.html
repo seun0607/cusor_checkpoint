@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Cards</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .pricing-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            max-width: 1200px;
+        }
+
+        .pricing-card {
+            width: 300px;
+            background-color: #fff;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            padding: 25px;
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 0;
+            color: #2c3e50;
+        }
+
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #27ae60;
+            margin: 15px 0;
+        }
+
+        .price-period {
+            font-size: 14px;
+            color: #7f8c8d;
+            font-weight: normal;
+        }
+
+        .features {
+            list-style: none;
+            padding-left: 0;
+            margin: 20px 0;
+        }
+
+        .features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f1f1f1;
+            display: flex;
+            align-items: center;
+        }
+
+        .features li:before {
+            content: "✓";
+            color: #27ae60;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .btn {
+            background: #3498db;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        .popular {
+            border-top: 4px solid #3498db;
+            position: relative;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            background: #3498db;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+        <!-- Basic Plan Card -->
+        <div class="pricing-card">
+            <h2 class="title">Basic Plan</h2>
+            <p class="price">$9.99<span class="price-period">/month</span></p>
+            
+            <ul class="features">
+                <li>1 GB Storage</li>
+                <li>Basic Support</li>
+                <li>All Core Features</li>
+            </ul>
+            
+            <button class="btn">Start Trial</button>
+        </div>
+
+        <!-- Pro Plan Card (Popular) -->
+        <div class="pricing-card popular">
+            <div class="popular-badge">POPULAR</div>
+            <h2 class="title">Pro Plan</h2>
+            <p class="price">$19.99<span class="price-period">/month</span></p>
+            
+            <ul class="features">
+                <li>10 GB Storage</li>
+                <li>Priority Support</li>
+                <li>All Core Features</li>
+                <li>Advanced Analytics</li>
+                <li>Custom Domain</li>
+            </ul>
+            
+            <button class="btn">Start Trial</button>
+        </div>
+
+        <!-- Enterprise Plan Card -->
+        <div class="pricing-card">
+            <h2 class="title">Enterprise Plan</h2>
+            <p class="price">$49.99<span class="price-period">/month</span></p>
+            
+            <ul class="features">
+                <li>Unlimited Storage</li>
+                <li>24/7 Support</li>
+                <li>All Features</li>
+                <li>Advanced Security</li>
+                <li>Dedicated Account Manager</li>
+                <li>API Access</li>
+            </ul>
+            
+            <button class="btn">Contact Sales</button>
+        </div>
+    </div>
+        
+    </body>
+    </html>
